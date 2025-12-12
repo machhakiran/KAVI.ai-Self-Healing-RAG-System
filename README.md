@@ -42,6 +42,8 @@ A self-healing system with:
 - ✅ **Local Embeddings**: Uses sentence-transformers (no OpenAI required)
 
 ## Features
+<img width="2990" height="1260" alt="image" src="https://github.com/user-attachments/assets/740a93f9-002d-45f2-aff2-7148cea08c6c" />
+
 
 ### Query Enhancement
 - **HyDE (Hypothetical Document Embeddings)**: Improves recall by 15-30%
